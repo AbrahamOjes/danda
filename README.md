@@ -4,6 +4,14 @@ An open protocol for collaborative fraud defense.
 
 Fraud crosses payment networks. The evidence often doesn't. Danda gives fintechs a common way to share a fraud signal, check it against what they see, and correct it when they get it wrong. The goal is to catch fraud earlier without making legitimate payments harder.
 
+## What is Open Source Defense (OSDef)?
+
+Open Source Defense is our name for a simple idea: make the tools and rules for defending against fraud open to review and improvement, without making sensitive evidence public.
+
+Open Source Intelligence (OSINT) starts with publicly available information. OSDef is about **how we defend together**. In Danda, anyone can inspect the proposed protocol for reporting, corroborating, and retracting fraud signals. Only authorized participants can see the evidence they're allowed to receive, and each fintech decides how to respond.
+
+**Open rules. Restricted evidence. Independent decisions.**
+
 ## How it would work
 
 Imagine a fintech confirms that an account received money from a stolen wallet. The next fintech shouldn't have to discover the same pattern from scratch.
@@ -12,11 +20,9 @@ Imagine a fintech confirms that an account received money from a stolen wallet. 
 2. **Corroborate.** A second fintech checks the signal against its own records. It can add independent evidence or leave the signal unconfirmed. A customer paying from their spouse's account shouldn't be blocked just because the names differ.
 3. **Retract.** If the report was wrong, the sender issues a correction through the same channel. Everyone who received the signal gets the update and can revisit any decision that relied on it.
 
-## What stays open, and what stays private
+## Who runs it?
 
-Danda is a shared language, not a shared blacklist. The specification and reference implementation are intended to be open. Evidence is not public, and each fintech remains responsible for its own decisions. No Danda signal by itself should block a payment.
-
-Middlefour is starting the project. Ithamar can speak Danda, but no participant should have to use Ithamar or hand Middlefour control over its payments.
+Middlefour is starting Danda and intends to publish the specification and reference implementation. Ithamar can speak Danda, but no participant should have to use it or hand Middlefour control over payments. Danda is a shared language, not a shared blacklist. No signal by itself should block a payment.
 
 ## The first pilot
 
