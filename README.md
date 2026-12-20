@@ -6,11 +6,60 @@ An open protocol for collaborative fraud defense.
 
 Fraud crosses payment networks. The evidence often doesn't. Danda gives fintechs a common way to share a fraud signal, check it against what they see, and correct it when they get it wrong. The goal is to catch fraud earlier without making legitimate payments harder.
 
+Our vision is a **distributed immune system for Africa's financial ecosystem**: a defense that sees threats early, shares intelligence across institutions, adapts as fraud evolves, and protects legitimate activity. No single institution needs to see or control the whole network.
+
 ## Why the name Danda?
 
 The name comes from the Igbo saying *ibu anyi danda*: “No load is too heavy for danda.” In the saying, *danda* is a kind of ant. Nigerian philosopher [Innocent Asouzu](https://www.pdcnet.org/collection/fshow?file_type=pdf&id=tap_2011_0003_0002_0009_0034&pdfname=tap_2011_0003_0002_0013_0038.pdf#page=2) drew on the saying to explain what becomes possible when each contributes to a shared effort.
 
 That's why the ant is our mark. No fintech sees the whole picture on its own. Together, they can piece it together without handing any one participant control.
+
+## Inspired by nature: social immunity
+
+Ant colonies do something remarkable. They protect themselves collectively despite having no central decision-maker directing every worker. Biologists call the collective defenses against disease **social immunity**. We draw on this and other aspects of ant collective behavior to design Danda.
+
+### 1. Decentralized intelligence
+
+An ant colony allocates work through local encounters rather than instructions from a central commander. Each ant knows very little about the colony as a whole, yet the interactions between them produce coordinated behavior. [Research on ant task allocation](https://web.stanford.edu/~dmgordon/old2/Gordon1996_Nature.pdf).
+
+**In Danda:** each fintech sees its own transactions and makes its own decisions. Institutions exchange a common, authenticated signal instead of handing over their customer records or risk decisions to a central authority. The network can become more informed than any one participant without any one participant controlling the others.
+
+### 2. Alarm signals that respect context
+
+Ants can alert one another through chemical signals. In *Temnothorax rugatulus*, researchers found that the same alarm signal attracted workers near their home nest but deterred them from a potential new nest. The response depended on context. [Research on context-dependent alarm signals](https://pubmed.ncbi.nlm.nih.gov/25013103/).
+
+**In Danda:** a reported event is a call to investigate, not an instruction to freeze funds. A receiving fintech checks the signal against its own evidence, the circumstances of the payment, and its obligations. Different participants may reasonably take different actions on the same alert.
+
+### 3. Recognize real threats without harming legitimate activity
+
+Carpenter ants recognize nestmates through chemical cues. In experiments, an alarm-related chemical improved recognition in both directions: fewer outsiders were accepted and fewer nestmates were mistakenly rejected. [Research on recognition accuracy](https://pubmed.ncbi.nlm.nih.gov/30720368/) and [the follow-up study on speed and accuracy](https://pubmed.ncbi.nlm.nih.gov/34605911/).
+
+**In Danda:** we want the same improvement in both directions. Catch more actual fraud while interrupting fewer legitimate transactions. No person should be treated as a threat because of their identity, nationality, or membership in a group. Decisions must be based on relevant, lawful evidence. A Nigerian merchant receiving payment from a customer's spouse, for example, should not lose a legitimate sale because of a name mismatch alone. Zero false positives is our ambition; we must measure missed fraud as well.
+
+### 4. Adapt and contain
+
+In a study of black garden ants exposed to pathogens, both exposed ants and their nestmates altered their network of contacts in ways that limited disease transmission. The colony adapted its behavior in response to a changing threat. [Research on social network plasticity](https://pubmed.ncbi.nlm.nih.gov/30467168/).
+
+**In Danda:** newly confirmed patterns should help the right authorized institutions prioritize their investigations. The network should limit the spread of both fraud and unreliable information. Share only the necessary evidence with the appropriate recipients, and coordinate proportionate, independently governed responses rather than indiscriminate or network-wide restrictions.
+
+### 5. Reinforce what holds up; correct what doesn't
+
+Ant recruitment uses positive feedback, but negative feedback helps prevent a colony from becoming stuck following an unhelpful trail. Pheromone traces can also decay. [Research on flexible collective decisions](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0044501) and [trail decay](https://doi.org/10.1046/j.1365-3032.2003.00332.x).
+
+**In Danda:** independent corroboration can strengthen evidence; copying the same report cannot. Contradictions, corrections, and expiry must reduce a signal's influence. Retractions must reach the original recipients promptly, and stale or replayed reports must not restore a withdrawn signal. The network must be as good at clearing a mistaken suspicion as it is at raising a valid one.
+
+## Danda Swarm: the long-term intelligence
+
+The protocol is the common language. The swarm is the intelligence that could emerge as independent participants use it to learn together.
+
+- **Observe locally.** Each institution detects and investigates through its own systems.
+- **Share selectively.** Authenticated, purpose-limited signals reach authorized recipients quickly; raw customer records stay with their custodians.
+- **Corroborate independently.** Independent evidence, not the number of repeated claims, determines how much weight a lead deserves.
+- **Learn from outcomes.** Confirmed fraud, cleared cases and corrections can help improve detection rules. Review proposed changes, test in shadow mode, measure both missed fraud and false flags, and keep changes reversible.
+
+Danda Swarm is a proposed future intelligence layer on top of the open protocol, not a live system or a requirement to use an AI model. Collective intelligence must never become collective punishment. An entire network can be wrong, which is why independent decisions, accountable review, safeguards against corrupted signals, and a clear correction path matter.
+
+**The goal is not to make payments harder. It is to make fraud harder while making legitimate payments safer and smoother.**
 
 ## Open Source Defense (OSDef)
 
