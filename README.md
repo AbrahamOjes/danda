@@ -22,7 +22,7 @@ Imagine a fintech confirms that an account received money from a stolen wallet. 
 
 ## Who runs it?
 
-Middlefour is starting Danda and intends to publish the specification and reference implementation. Ithamar can speak Danda, but no participant should have to use it or hand Middlefour control over payments. Danda is a shared language, not a shared blacklist. No signal by itself should block a payment.
+Middlefour is starting Danda and intends to publish the specification and reference implementation. Each participating fintech retains control of its own payment decisions. Danda is a shared language, not a shared blacklist. No signal by itself should block a payment.
 
 ## The first pilot
 
