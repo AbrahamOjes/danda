@@ -12,11 +12,27 @@ The name comes from the Igbo saying *ibu anyi danda*: “No load is too heavy fo
 
 That's why the ant is our mark. No fintech sees the whole picture on its own. Together, they can piece it together without handing any one participant control.
 
-## What is Open Source Defense (OSDef)?
+## Open Source Defense (OSDef)
 
-Open Source Defense is our name for a simple idea: make the tools and rules for defending against fraud open to review and improvement, without making sensitive evidence public.
+**Open Source Defense is the practice of building the rules, tools, and tests for collective defense in the open, while keeping sensitive evidence restricted and decisions with the people accountable for them.** OSDef is Danda's term for this approach, not an established industry standard.
 
-Open Source Intelligence (OSINT) starts with publicly available information. OSDef is about **how we defend together**. In Danda, anyone can inspect the proposed protocol for reporting, corroborating, and retracting fraud signals. Only authorized participants can see the evidence they're allowed to receive, and each fintech decides how to respond.
+### What OSINT taught us
+
+[Open Source Intelligence (OSINT)](https://www.dni.gov/files/ODNI/documents/IC_OSINT_Strategy.pdf#page=5) turns publicly or commercially available information into intelligence that answers a specific question. A public report about an impersonation site, for example, can give another team a lead to check instead of starting from scratch. The lesson isn't that every source should be public. It's that an observation becomes more useful when others can check it, add context, and act on what they learn.
+
+OSINT asks **where the intelligence comes from**. OSDef asks **how defenders work together and what rules they can inspect**. An OSDef system can use OSINT, but it can also work with time-limited, lawfully shared signals derived from private evidence. Opening the protocol does not open anyone's transaction history.
+
+### The baseline we're building on
+
+- **A common language.** [OASIS STIX and TAXII](https://oasis-open.github.io/cti-documentation/) show how separate security tools can describe and exchange threat intelligence without adopting the same product. Danda takes that interoperability principle into fraud defense.
+- **Clear limits on sharing.** [FIRST's Traffic Light Protocol](https://www.first.org/tlp/) gives incident responders a shared way to communicate who may receive information. Danda needs explicit rules for who can receive a signal, for what purpose, and for how long. A sharing label is not a legal basis or an access control.
+- **Collaboration with privacy safeguards.** [FATF's work on collaborative analytics and data protection](https://www.fatf-gafi.org/en/publications/digitaltransformation/documents/data-pooling-collaborative-analytics-data-protection.html) explores what financial institutions can learn together while protecting personal data. That supports testing collaboration, not assuming that more sharing is always better or that the same rules apply everywhere.
+
+### What Danda adds
+
+The first version should prove that a fintech can **report, corroborate, and retract** a signal, and that another team can implement a receiver from the published spec and synthetic tests alone, without a Middlefour account, SDK, or hosted service. Every signal should have a source, a reason, and an expiry. An uncorroborated report is a lead, not a verdict. A correction should reach the same recipients as the original, and no signal should block a payment on its own.
+
+We believe OSDef can be the foundation for fraud intelligence that improves as participants learn what they got right and wrong. The first test is practical: can teams see real fraud earlier, disturb fewer legitimate payments, and correct mistakes faster than they do today? **Zero false positives is the ambition, not a claim.** Start in shadow mode, measure missed fraud as well as false flags, and make changes reviewable and reversible before they affect real payments.
 
 **Open rules. Restricted evidence. Independent decisions.**
 
