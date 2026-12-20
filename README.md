@@ -1,8 +1,16 @@
 # Danda
 
+![Danda. Fraud moves fast. Evidence should move faster.](assets/danda-banner.png)
+
 An open protocol for collaborative fraud defense.
 
 Fraud crosses payment networks. The evidence often doesn't. Danda gives fintechs a common way to share a fraud signal, check it against what they see, and correct it when they get it wrong. The goal is to catch fraud earlier without making legitimate payments harder.
+
+## Why the name Danda?
+
+The name comes from the Igbo saying *ibu anyi danda*: “No load is too heavy for danda.” In the saying, *danda* is a kind of ant. Nigerian philosopher [Innocent Asouzu](https://www.pdcnet.org/collection/fshow?file_type=pdf&id=tap_2011_0003_0002_0009_0034&pdfname=tap_2011_0003_0002_0013_0038.pdf#page=2) drew on the saying to explain what becomes possible when each contributes to a shared effort.
+
+That's why the ant is our mark. No fintech sees the whole picture on its own. Together, they can piece it together without handing any one participant control.
 
 ## What is Open Source Defense (OSDef)?
 
