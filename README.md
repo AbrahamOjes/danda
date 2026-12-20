@@ -1,6 +1,6 @@
 # Danda
 
-![Danda. Fraud moves fast. Evidence should move faster.](assets/danda-banner.png)
+![Danda. Open Source Defense (OSDef). An open protocol for collaborative fraud defense.](assets/danda-osdef-banner.svg)
 
 An open protocol for collaborative fraud defense.
 
