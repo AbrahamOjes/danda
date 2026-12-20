@@ -12,6 +12,16 @@ Open Source Intelligence (OSINT) starts with publicly available information. OSD
 
 **Open rules. Restricted evidence. Independent decisions.**
 
+## What we believe
+
+**Legitimate users should not pay the price for fraud.** Zero false positives is the north star, not a claim. A signal should give a fintech a reason to investigate, not a verdict to enforce. A different account name or a payment made on someone else's behalf can be normal. If the evidence is weak, Danda should make that uncertainty visible. We should measure both the fraud we miss and the legitimate payments we would have disrupted.
+
+**Collaboration should make everyone faster.** One fintech may see only part of a pattern. Another may have evidence that confirms it or shows why it was mistaken. The protocol should let signals reach the right team before a payout decision, and let corrections travel just as fast. Fintechs can share what they learn without outsourcing their judgment.
+
+**Compliance belongs in the design.** Share the minimum needed for a defined purpose, only with authorized participants and on a lawful basis. Make access auditable and give signals clear expiration and retention rules. Start with how payments actually work in Nigeria, and account for local payment practices and legal requirements as the network grows.
+
+**The long-term vision is an intelligence that learns from the network.** Danda should adapt as fraud changes and as participants learn what their rules get wrong. Confirmed cases, corrections, and evidence that clears legitimate activity should all inform the next version. Test changes in shadow mode, review the results, and make changes reversible before putting them into use. Self-evolving should mean getting better from feedback, not changing the rules in secret or deciding who gets paid.
+
 ## How it would work
 
 Imagine a fintech confirms that an account received money from a stolen wallet. The next fintech shouldn't have to discover the same pattern from scratch.
