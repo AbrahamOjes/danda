@@ -12,6 +12,17 @@ Open Source Intelligence (OSINT) starts with publicly available information. OSD
 
 **Open rules. Restricted evidence. Independent decisions.**
 
+## Why we're building Danda
+
+Fraud makes everyone pay. Fintechs absorb direct losses and spend time investigating the same patterns in isolation. Customers lose trust when their money goes missing, but also when a legitimate payment gets held up and nobody can tell them why. Fighting fraud shouldn't make it harder for people to use their own money.
+
+Fintechs in Nigeria and across Africa can pool engineering effort, share what they learn from incidents, and build defenses that adapt faster than any one team could alone. **Pool the work, not the power.** The protocol is shared. Customer records aren't pooled, and each institution keeps control of its decisions.
+
+- **Customers and merchants** should be able to pay, get paid, and run their businesses without unnecessary holds or extra checks. When a decision is wrong, there should be a way to correct it.
+- **Fintechs and payment partners** can get earlier warnings, avoid duplicating investigations, and learn from each other's mistakes without giving up control over their own risk decisions.
+- **Investors and boards** need to trust that a business can grow without letting fraud losses or unnecessary payment friction grow with it. Measure both, alongside how quickly teams correct mistakes.
+- **Regulators and auditors** need to see why evidence was shared, who could access it, and how a decision was made or corrected. Compliance is the floor. The defense still has to work as fraud changes.
+
 ## What we believe
 
 **Legitimate users should not pay the price for fraud.** Zero false positives is the north star, not a claim. A signal should give a fintech a reason to investigate, not a verdict to enforce. A different account name or a payment made on someone else's behalf can be normal. If the evidence is weak, Danda should make that uncertainty visible. We should measure both the fraud we miss and the legitimate payments we would have disrupted.
