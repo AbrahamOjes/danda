@@ -20,9 +20,11 @@ Imagine a fintech confirms that an account received money from a stolen wallet. 
 2. **Corroborate.** A second fintech checks the signal against its own records. It can add independent evidence or leave the signal unconfirmed. A customer paying from their spouse's account shouldn't be blocked just because the names differ.
 3. **Retract.** If the report was wrong, the sender issues a correction through the same channel. Everyone who received the signal gets the update and can revisit any decision that relied on it.
 
-## Who runs it?
+## An open standard shaped by its participants
 
-Middlefour is starting Danda and intends to publish the specification and reference implementation. Each participating fintech retains control of its own payment decisions. Danda is a shared language, not a shared blacklist. No signal by itself should block a payment.
+Danda is a shared language, not a shared blacklist. Fintechs can implement the protocol with their own tools and keep control of their payment decisions. No signal by itself should block a payment.
+
+Middlefour started the project. The goal is for participating fintechs to shape the specification together through an open working group.
 
 ## The first pilot
 
